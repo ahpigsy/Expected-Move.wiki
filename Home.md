@@ -44,12 +44,12 @@ Select a profit target percentage and a Volatility Breakout Value.
 
 Update the pair settings and save changes and you're ready to go!
 
+## Understanding the Side Panel  
+
+![image](https://github.com/user-attachments/assets/9574033f-71f2-441c-a8c0-9b4333af7c86)
+  
 
 
-
-In this lesson, we cover the basics.
-
-![Lesson 1 Image](lesson-1/images/lesson1-image.png)
 
 ### Step-by-Step Guide
 
