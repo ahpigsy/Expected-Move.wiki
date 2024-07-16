@@ -1,6 +1,6 @@
 # Expected Move and Expected Move Plus
 
-Welcome to the Expected Move strategy tutorial! This guide will help you learn [topic].
+Welcome to the Expected Move strategy tutorial!
 
 ## Introduction
 
