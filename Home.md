@@ -9,8 +9,10 @@ Welcome to the Expected Move strategy tutorial! This guide will help you learn [
 Experience smarter trading with our advanced algorithmic strategy powered by Power Law!  
 Our code seamlessly integrates with your trading system, bringing you the following cutting-edge features:  
 
-**Time-based Execution:** Ensures trades are executed only when optimal conditions are met, reducing unnecessary transactions.  
-**Custom Indicators:** Utilizes a powerful Power Law custom indicator that calculates the average range between candle highs and lows over multiple periods, helping to predict market movements accurately.  
+**Time-based Execution:** Ensures trades are executed only when optimal conditions are met, reducing unnecessary transactions.
+  
+**Custom Indicators:** Utilizes a powerful Power Law custom indicator that calculates the average range between candle highs and lows over multiple periods, helping to predict market movements accurately.
+  
 **Volatility Measurement:** Computes a volatility score based on recent candles, giving you insights into market fluctuations. Trades can be automated based on this volatility score to ensure breakout moves are not missed.  
 **Automated Order Management:** Automatically cancels all limit sell orders when certain conditions are met, preventing unwanted trades.  
 **Strategic Buying & Selling:** Implements sophisticated strategies combining stochastic indicators and expected price movements to determine the best times to buy or sell, maximizing your profit potential.  
