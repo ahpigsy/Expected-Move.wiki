@@ -9,6 +9,8 @@ Here is an introductory image to get you started:
 ![Intro Image](images/intro-image.jpg)
 
 ## Lesson 1: Basics
+![Lesson 1 Image](lesson-1/images/lesson1-image.png)
+
 
 In this lesson, we cover the basics.
 
