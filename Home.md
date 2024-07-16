@@ -25,7 +25,7 @@ Our code seamlessly integrates with your trading system, bringing you the follow
   
 **Real-time Notifications:** Keeps you informed with real-time notifications about current market conditions and trading actions, ensuring you're always in the loop.  
 
-Transform your trading approach with our intelligent algorithm, designed to optimize your strategy and enhance your trading efficiency. Whether you're aiming for short-term gains or long-term success, our code adapts to your needs, providing reliable and actionable insights every step of the way.
+**Transform your trading approach with our intelligent algorithm, designed to optimize your strategy and enhance your trading efficiency. Whether you're aiming for short-term gains or long-term success, our code adapts to your needs, providing reliable and actionable insights every step of the way.**
 
 ## Lesson 1: Basics
 ![Lesson 1 Image](lesson-1/images/lesson1-image.png)
