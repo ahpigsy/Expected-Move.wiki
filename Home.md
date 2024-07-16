@@ -46,7 +46,28 @@ Update the pair settings and save changes and you're ready to go!
 
 ## Understanding the Side Panel  
 
-![image](https://github.com/user-attachments/assets/9574033f-71f2-441c-a8c0-9b4333af7c86)
+![image](https://github.com/user-attachments/assets/9574033f-71f2-441c-a8c0-9b4333af7c86)  
+Some are self explanatory others are explained here. 
+ 
+**% Profit Vol (ROI)**  
+The ROI formula calculates the percentage return on the invested capital. It shows how much profit or loss you have made relative to the amount of money invested. ROI measures the efficiency or profitability of an investment. A higher ROI indicates a more profitable investment, while a negative ROI indicates a loss.  
+You can use this measure as a comparison to other Gunbot strategies. This calculation has been used in Gunbot competitions to determine the winning strategy.  
+
+**Buy/Sell Ratio**  
+Is a measure of the proportion of sell orders to buy orders.  
+Different trading strategies can result in varying buy/sell ratios. For example, using the Expected Range mode often results in a higher buy/sell ratio. This is because the algorithm aims to buy low and sell high in a single step, ideally achieving a 1:1 ratio (displayed as 1.00). A higher ratio in this context suggests successful execution of this strategy, reflecting the algorithm's effectiveness in capitalizing on price fluctuations.  
+The Stoch trading mode on the other hand will typically have a lower ratio because it will only buy below a certain Stoch value. It's may have several buys and make a single sell above the predetermined Stoch Sell level.  
+
+**Stoch Buy Level**  
+In the 'Stoch' or 'Expected & Stoch' trading modes, the Stoch Buy Level is the threshold value below which the strategy will initiate a market buy order.  
+
+**Stoch Sell Level**  
+In the 'Stoch' or 'Expected & Stoch' trading modes, the Stoch Sell Level is the threshold value above which the strategy will initiate a market sell order.  Is used in conjunction with Stoch Profit Target below.  
+
+**Stoch Profit Target**  
+The Stoch Profit Target works alongside the Stoch Sell Level to trigger a market sell order. Both conditions must be met for the sell order to be executed.  The selling price is determined by adding percentage value to the Average Buy Price. A custom indicator is shown on chart at the selling price.  
+![image](https://github.com/user-attachments/assets/db50e042-bc66-4675-b7bc-54db9a88e4eb)
+ 
   
 
 
