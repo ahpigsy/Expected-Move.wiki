@@ -27,8 +27,23 @@ Welcome to the Expected Move strategy tutorial! This guide will help you learn [
 
 **Transform your trading approach with our intelligent algorithm, designed to optimize your strategy and enhance your trading efficiency. Whether you're aiming for short-term gains or long-term success, our code adapts to your needs, providing reliable and actionable insights every step of the way.**
 
-## Lesson 1: Basics
-![Lesson 1 Image](lesson-1/images/lesson1-image.png)
+## Getting Started
+![image](https://github.com/user-attachments/assets/2e2d3d40-89e2-4a34-b1c5-424168b0c5bb)
+
+From the Trading Settings Page select either 'expected_move' or 'expected_move_plus'  
+
+![image](https://github.com/user-attachments/assets/8cd72670-de64-4b40-a70d-c4194bd85c7f)  
+
+From the Basic Strategy Settings add a Trading Limit, Time Frame and if necessary an Ignore Trades Before value  
+
+![image](https://github.com/user-attachments/assets/03c7054b-99dd-4e9f-91b0-0f537f309d84)  
+
+Next choose your Trading Modes. Default values are shown, but you must at least choose one of the following. Expected Move Mode, Stoch Mode, Stoch and Expected Combined or Volatility Breakout.  
+Select a profit target percentage and a Volatility Breakout Value.  
+
+Update the pair settings and save changes and you're ready to go!
+
+
 
 
 In this lesson, we cover the basics.
