@@ -4,7 +4,8 @@ Welcome to the Expected Move strategy tutorial! This guide will help you learn [
 
 ## Introduction
 
-![image](https://github.com/user-attachments/assets/9a7eba71-2417-4f41-b5d0-79388e46ed0f)
+![image](https://github.com/user-attachments/assets/e6aa4bcd-e569-440f-8311-938cd11d745f)
+
 
 **Experience smarter trading with our advanced algorithmic strategy powered by Power Law!  Our code seamlessly integrates with Gunbot trading system, bringing you the following cutting-edge features**:  
 
