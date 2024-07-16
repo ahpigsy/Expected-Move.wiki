@@ -6,7 +6,7 @@ Welcome to the Expected Move strategy tutorial! This guide will help you learn [
 
 Here is an introductory image to get you started:
 
-![Intro Image](images/intro-image.png)
+![Intro Image](images/intro-image.jpg)
 
 ## Lesson 1: Basics
 
