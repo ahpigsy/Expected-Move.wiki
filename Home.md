@@ -65,7 +65,7 @@ In the 'Stoch' or 'Expected & Stoch' trading modes, the Stoch Buy Level is the t
 In the 'Stoch' or 'Expected & Stoch' trading modes, the Stoch Sell Level is the threshold value above which the strategy will initiate a market sell order.  Is used in conjunction with Stoch Profit Target below.  
 
 **Stoch Profit Target**  
-The Stoch Profit Target works alongside the Stoch Sell Level to trigger a market sell order. Both conditions must be met for the sell order to be executed.  The selling price is determined by adding percentage value to the Average Buy Price. A custom indicator is shown on chart at the selling price.  
+The Stoch Profit Target works alongside the Stoch Sell Level to trigger a market sell order. Both conditions must be met for the sell order to be executed.  The selling price is determined by adding percentage value to the Average Buy Price. A custom indicator is shown on chart at the selling price, (see below).  
 ![image](https://github.com/user-attachments/assets/db50e042-bc66-4675-b7bc-54db9a88e4eb)
  
   
