@@ -72,7 +72,7 @@ The Stoch Profit Target works alongside the Stoch Sell Level to trigger a market
 
 
 
-### Step-by-Step Guide
+### How to trade. Step-by-Step Guide
 
 Follow these steps to complete the lesson:
 
