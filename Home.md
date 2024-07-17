@@ -69,7 +69,13 @@ The Stoch Profit Target works alongside the Stoch Sell Level to trigger a market
 ![image](https://github.com/user-attachments/assets/db50e042-bc66-4675-b7bc-54db9a88e4eb)  
 
 **Volatility Indicator**  
-The calculation measures the price volatility of the pair over a predetermined period. This score indicates how much the price fluctuates relative to the highest closing price in the specified period, providing a normalized measure of volatility.
+The calculation measures the price volatility of the pair over a predetermined period. This score indicates how much the price fluctuates relative to the highest closing price in the specified period, providing a normalized measure of volatility.  
+Typically a score of between 0 - 5 is Normal Volatility.  
+5-10 is Moderate.  
+10-20 is High.  
+20+ is Extreme. 
+
+
  
   
 
