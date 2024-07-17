@@ -66,7 +66,10 @@ In the 'Stoch' or 'Expected & Stoch' trading modes, the Stoch Sell Level is the 
 
 **Stoch Profit Target**  
 The Stoch Profit Target works alongside the Stoch Sell Level to trigger a market sell order. Both conditions must be met for the sell order to be executed.  The selling price is determined by adding percentage value to the Average Buy Price. A custom indicator is shown on chart at the selling price, (see below).  
-![image](https://github.com/user-attachments/assets/db50e042-bc66-4675-b7bc-54db9a88e4eb)
+![image](https://github.com/user-attachments/assets/db50e042-bc66-4675-b7bc-54db9a88e4eb)  
+
+**Volatility Indicator**  
+The calculation measures the price volatility of the pair over a predetermined period. This score indicates how much the price fluctuates relative to the highest closing price in the specified period, providing a normalized measure of volatility.
  
   
 
