@@ -81,18 +81,28 @@ This power-law transformation expected range is used to understand typical price
 ![image](https://github.com/user-attachments/assets/e360d9c5-9226-40dd-b59a-719f73fd30a9)  
 **It's the most critical aspect of the entire strategy. Where the strategy calculates the buy low and sell high price for a particular candle period.**
  
+## How to trade  
+
+### Pair/Period/Trading Limit  
+
+Users need to consider what they are trying to achieve with this strategy. Slow and steady capital growth, moderate returns over time, or fast lower returns over smaller time periods.  
+This is achieved by choosing the correct Pair/Period/Trading Limit for your circumstance.  
+Simulator mode is your friend in this instance. Use the simulator to choose a pair and time frame and look at your Expected Move % Range.  
+
+![image](https://github.com/user-attachments/assets/d530a6ba-cb46-4d42-bf5a-4fa403ea69f4)  
+**SOL/USDT 2.07%**  
+![image](https://github.com/user-attachments/assets/63f72593-ca63-43d6-bfeb-fa2f55c3f827)  
+**AVAX/USDT 3.3%**  
+![image](https://github.com/user-attachments/assets/dc5da191-821e-4080-9c77-55903a9a18a4)  
+**JASMY/USDT 1.76%**  
+![image](https://github.com/user-attachments/assets/91e48694-93d9-4091-85a8-5344fa916fb2)  
+**BTC/USDT 2.3%  **
+
+
+
 
 
  
-  
-
-
-
-## How to trade  
-
-### Choose the correct pair time period combo 
-
-Follow these steps to complete the lesson:
 
 1. Step one description.
    ![Step One Image](images/step-one-image.png)
