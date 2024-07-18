@@ -29,11 +29,12 @@ Welcome to the Expected Move strategy tutorial!
 
 ## Getting Started  
 
-![image](https://github.com/user-attachments/assets/90217bbb-da24-4f14-804d-bef246695dd8)   
+![image](https://github.com/user-attachments/assets/e6512da5-868d-4632-8e5a-92e260991cf7)  
+  
 After adding a new pair from the Trading Settings Page, edit the pair.
 You now need to select from the Strategy pulldown either 'expected_move' or 'expected_move_plus'  
 
-![image](https://github.com/user-attachments/assets/8cd72670-de64-4b40-a70d-c4194bd85c7f)  
+![image](https://github.com/user-attachments/assets/97d371df-1f0b-41c9-b1fb-267f1fa3281d)  
 
 From the Basic Strategy Settings add a Trading Limit, Time Frame and if necessary an Ignore Trades Before value  
 
