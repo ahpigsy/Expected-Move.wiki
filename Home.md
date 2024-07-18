@@ -73,7 +73,14 @@ The calculation measures the price volatility of the pair over a predetermined p
 Typically a score of between 0 - 5 is Normal Volatility.  
 5-10 is Moderate.  
 10-20 is High.  
-20+ is Extreme. 
+20+ is Extreme.  
+Use this indicator in conjunction with the user submitted 'Volatility Value' to generate breakout buys, either from a higher high breakout or a breakout from the low price position.  
+
+**Expected Move % Range**  
+This power-law transformation expected range is used to understand typical price movement and volatility of the pair over a significant number of periods.  
+![image](https://github.com/user-attachments/assets/e360d9c5-9226-40dd-b59a-719f73fd30a9)  
+**It's the most critical aspect of the entire strategy. Where the strategy calculates the buy low and sell high price for a particular candle period.**
+ 
 
 
  
