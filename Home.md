@@ -100,8 +100,17 @@ Simulator mode is your friend in this instance. Use the simulator to choose a pa
 ![image](https://github.com/user-attachments/assets/0de7aae2-4192-42cd-89a7-de88d0aee3a0)  
 **NOT/USDT 0.35%**  
 
-### Saftey Feature 1 Trade Per Candle   
+### Safety Feature 1 Trade Per Candle   
+Expected Move has a safety feature that only allows 1 trade per candle period. So consider the above trading scenarios and the consequences on your trading capital over a single days trading.  
+SOL/USDT Trading period 60 minutes divided into 1440 minutes per day = 24 X $40 Trading Limit = $960 per day.  
+AVAX/USDT (1440/120) x 30 = $360 per day.
+JASMY/USDT (1440/15) x 12 = $1152 per day.  
+BTC/USDT (1440/240) x 150 = $900 per day.  
+NOT/USDT (1440/1) x 10 = $14400 per day.  
 
+Consider these are the maximums that could happen per day, unlikely buy you must take it into consideration.  
+
+ 
 
 
 
