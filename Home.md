@@ -85,9 +85,9 @@ This power-law transformation expected range is used to understand typical price
 
 ### Pair/Period/Trading Limit  
 
-Users need to consider what they are trying to achieve with this strategy. Slow and steady capital growth, moderate returns over time, or fast lower returns over smaller time periods.  
+Expected Move strategy allows for several ways to increase your wealth.  Users need to consider what they are trying to achieve.  Slow and steady capital growth, moderate returns over time, or fast lower returns over smaller time periods.  
 This is achieved by choosing the correct Pair/Period/Trading Limit for your circumstance.  
-Simulator mode is your friend in this instance. Use the simulator to choose a pair and time frame and look at your Expected Move % Range.  
+Simulator mode is your friend in this instance. Use the simulator to choose a pair and time frame and look at your Expected Move % Range.  See the examples below.  
 
 ![image](https://github.com/user-attachments/assets/d530a6ba-cb46-4d42-bf5a-4fa403ea69f4)  
 **SOL/USDT 2.07%**  
@@ -100,6 +100,8 @@ Simulator mode is your friend in this instance. Use the simulator to choose a pa
 ![image](https://github.com/user-attachments/assets/0de7aae2-4192-42cd-89a7-de88d0aee3a0)  
 **NOT/USDT 0.35%**  
 
+The Expected Move % Range value gives you an indication as to the profit return you'll receive per trade when using the default trading mode Expected Move.  A higher Period will give you greater % returns but takes longer to achieve. Lower periods will give you lower returns but makes the trading more active with more frequent buys and sells. Carefully consider your Trading Limit/Period as this will impact your capital usage.
+
 ### Safety Feature 1 Trade Per Candle   
 Expected Move has a safety feature that only allows 1 trade per candle period. So consider the above trading scenarios and the consequences on your trading capital over a single days trading.  
 SOL/USDT Trading period 60 minutes divided into 1440 minutes per day = 24 X $40 Trading Limit = $960 per day.  
@@ -108,9 +110,10 @@ JASMY/USDT (1440/15) x 12 = $1152 per day.
 BTC/USDT (1440/240) x 150 = $900 per day.  
 NOT/USDT (1440/1) x 10 = $14400 per day.  
 
-Consider these are the maximums that could happen per day, unlikely buy you must take it into consideration.  
-**WARNING: Expected Move does not have any stop loss feature and it will use all funds in your account if allowed.**  
-Ultimately your aim is to
+Consider these are the maximums that could happen per day. This is unlikely as it would require the pair to be hitting the lower bound buy price on every time frame without any retracement to the upside.
+ 
+So having said all this, generally a good starting point is to select a period that will generate a return of at least 1%. 
+Ultimately your aim is to choose your Trading Limit/Period that your financial situation can tolerate.  
   
 ### Trading Modes  
 
@@ -128,5 +131,6 @@ Ultimately your aim is to
 3. Step three description.
 
 ## Conclusion
+**WARNING: Expected Move does not have any stop loss feature and it will use all funds in your account if allowed.** 
 
 We hope you enjoyed the tutorial!
