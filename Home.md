@@ -36,7 +36,7 @@ You now need to select from the Strategy pulldown either 'expected_move' or 'exp
 
 ![image](https://github.com/user-attachments/assets/97d371df-1f0b-41c9-b1fb-267f1fa3281d)  
 
-From the Basic Strategy Settings add a Trading Limit, Time Frame and if necessary an Ignore Trades Before value  
+From the Basic Strategy Settings add a Trading Limit, Period and if necessary an Ignore Trades Before value  
 
 ![image](https://github.com/user-attachments/assets/03c7054b-99dd-4e9f-91b0-0f537f309d84)  
 
