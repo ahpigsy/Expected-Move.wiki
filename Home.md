@@ -96,7 +96,8 @@ Simulator mode is your friend in this instance. Use the simulator to choose a pa
 ![image](https://github.com/user-attachments/assets/dc5da191-821e-4080-9c77-55903a9a18a4)  
 **JASMY/USDT 1.76%**  
 ![image](https://github.com/user-attachments/assets/91e48694-93d9-4091-85a8-5344fa916fb2)  
-**BTC/USDT 2.3%  **
+**BTC/USDT 2.3%**  
+
 
 
 
