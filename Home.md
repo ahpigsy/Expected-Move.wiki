@@ -100,7 +100,7 @@ Simulator mode is your friend in this instance. Use the simulator to choose a pa
 ![image](https://github.com/user-attachments/assets/0de7aae2-4192-42cd-89a7-de88d0aee3a0)  
 **NOT/USDT 0.35%**  
 
-### 1 Trade Per Candle  
+### Saftey Feature 1 Trade Per Candle   
 
 
 
