@@ -109,7 +109,8 @@ BTC/USDT (1440/240) x 150 = $900 per day.
 NOT/USDT (1440/1) x 10 = $14400 per day.  
 
 Consider these are the maximums that could happen per day, unlikely buy you must take it into consideration.  
-**WARNING: Expected Move does not have any stop loss feature and it will use all funds in your account if allowed.**
+**WARNING: Expected Move does not have any stop loss feature and it will use all funds in your account if allowed.**  
+Ultimately your aim is to
   
 ### Trading Modes  
 
