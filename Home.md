@@ -88,7 +88,9 @@ This power-law transformation expected range is used to understand typical price
 
 
 
-### How to trade. Step-by-Step Guide
+## How to trade  
+
+### Choose the correct pair time period combo 
 
 Follow these steps to complete the lesson:
 
