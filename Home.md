@@ -29,7 +29,7 @@ Welcome to the Expected Move strategy tutorial!
 
 ## Getting Started  
 
-![image](https://github.com/user-attachments/assets/2e2d3d40-89e2-4a34-b1c5-424168b0c5bb)  
+![image](https://github.com/user-attachments/assets/90217bbb-da24-4f14-804d-bef246695dd8)   
 After adding a new pair from the Trading Settings Page, edit the pair.
 You now need to select from the Strategy pulldown either 'expected_move' or 'expected_move_plus'  
 
