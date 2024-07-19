@@ -134,6 +134,8 @@ If the Volatility Indicator is above the user inputted Volatility Value a Market
 **Stoch Limit Order**  
 This is not so much a trading mode but rather an addition to the Stoch trading mode. Use this option to place Limit Sell orders instead of Market Sell orders at the Stoch Profit Target price.
 
+## What's the difference between Expected Move and Expected Move Plus Strategies?  
+
 ## Best Practises and Notes  
 1/ When changing settings it's always good practise to Stop Trading first, then make any changes and save them, then Start Trading again.  
 2/ **WARNING: Expected Move does not have any stop loss feature and it will use all funds in your account if allowed.**
