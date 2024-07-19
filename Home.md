@@ -145,6 +145,13 @@ If you want instant gratification and a more volatile trading experience use Exp
 ## Best Practises and Notes  
 1/ When changing settings it's always good practise to Stop Trading first, then make any changes and save them, then Start Trading again.  
 2/ **WARNING: Expected Move does not have any stop loss feature and it will use all funds in your account if allowed.**  
-3/ Don't change strategies between Expected Move and Expected Move Plus until you've exhausted your entire bag of quote.  Unpredictable PnL results (ie displayed trade losses) can occur if you change strategies mid stream.
+3/ Don't change strategies between Expected Move and Expected Move Plus until you've exhausted your entire bag of quote.  Unpredictable PnL results (ie displayed trade losses) can occur if you change strategies mid stream.  
+
+## Screenies  
+![image](https://github.com/user-attachments/assets/858d1121-9ade-4a22-ae57-1a1c7f0b32a3)  
+Expected Move strategy showing a line of Limit orders already sold and many more in the queue to be sold at at profit. 
+
+
+
 
 We hope you enjoyed the wiki! This will be updated on an ongoing basis.
