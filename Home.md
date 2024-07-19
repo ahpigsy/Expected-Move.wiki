@@ -147,4 +147,4 @@ If you want instant gratification and a more volatile trading experience use Exp
 2/ **WARNING: Expected Move does not have any stop loss feature and it will use all funds in your account if allowed.**  
 3/ Don't change strategies between Expected Move and Expected Move Plus until you've exhausted your entire bag of quote.  Unpredictable PnL results (ie displayed trade losses) can occur if you change strategies mid stream.
 
-We hope you enjoyed the tutorial!
+We hope you enjoyed the wiki! This will be updated on an ongoing basis.
