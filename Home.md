@@ -119,10 +119,10 @@ Ultimately your aim is to choose your Trading Limit/Period that your financial s
 Several trading modes are available. All can be used in conjunction with each other to obtain a variety of trading strategies.  
 
 **Expected Move**  
-This is the default trading mode as described above. Buy low and sell high targets are calculated from our Power Law algorithm based on the candle time period that's been selected. As soon as a Market Buy is made a corresponding Limit Sell order is placed at the High Sell Target Level.
+This is the default trading mode as described above. Buy low and sell high targets are calculated from our Power Law algorithm based on the candle time period that's been selected. As soon as a Market Buy is made a corresponding Limit Sell order is placed at the High Sell Target Level.  
 **Stoch**  
 Uses an internally calculated Stoch Buy indicator that has been previously input by the user. When the value is hit a market buy order is made at the Trading Limit value. Stoch Sell Level inputs along with a percentage gain set by the user is used to set the selling price. A green indicator is shown on the chart to indicate the selling level. The selling price is calculated as the Average Buy Price plus the Stoch Profit Target % value.
-When this mode is used in isolation no buy or sell targets is show on screen only the custom sell indicator. 
+When this mode is used in isolation no buy or sell targets is show on screen only the custom sell indicator.  
 **Expected & Stoch**  
 Combines both Expected and Stoch modes together. In order for a Market Buy to occur both the Lower Expected Buy Target and the Stoch Buy Level must be true. Using 
 
