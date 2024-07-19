@@ -129,7 +129,10 @@ When this mode is used in isolation no buy or sell targets is show on screen onl
 Combines both Expected and Stoch modes together. In order for a Market Buy to occur both the Lower Expected Buy Target and the Stoch Buy Level must be true. As with Expected Move mode, when a Market Buy order is placed a Limit Sell order is immediately placed at the Sell Target Level.  This trading mode is useful in limiting excessive buys at higher prices and conserving capital.
   
 **Volatility Breakout**  
-If the Volatility Indicator is above the user inputted Volatility Value a Market Buy occurs at the Expected Move Sell Target price.  As soon as a Market buy is made the green custom price target indicator is updated with the selling price. The selling price is calculated as the Average Buy Price plus the Stoch Profit Target % value. Use this trading mode to force buys on fast moving breakouts either from a low or high position.   This is a very powerful trading mode.
+If the Volatility Indicator is above the user inputted Volatility Value a Market Buy occurs at the Expected Move Sell Target price.  As soon as a Market buy is made the green custom price target indicator is updated with the selling price. The selling price is calculated as the Average Buy Price plus the Stoch Profit Target % value. Use this trading mode to force buys on fast moving breakouts either from a low or high position.   This is a very powerful trading mode, but can also lead to bagging coins very quickly.  
+
+**Stoch Limit Order**  
+This is not so much a trading mode but rather an addition to the Stoch trading mode. Use this option to place Limit Sell orders instead of Market Sell orders at the Stoch Profit Target price.
 
 ## Best Practises and Notes  
 1/ When changing settings it's always good practise to Stop Trading first, then make any changes and save them, then Start Trading again.  
