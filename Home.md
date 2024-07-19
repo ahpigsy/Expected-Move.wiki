@@ -130,7 +130,8 @@ Ultimately your aim is to choose your Trading Limit/Period that your financial s
 2. Step two description.
 3. Step three description.
 
-## Conclusion
-**WARNING: Expected Move does not have any stop loss feature and it will use all funds in your account if allowed.** 
+## Best Practises and Notes  
+1/ When changing settings it's always good practise to Stop Trading first, then make any changes and save them, then Start Trading again.  
+2/ **WARNING: Expected Move does not have any stop loss feature and it will use all funds in your account if allowed.**
 
 We hope you enjoyed the tutorial!
