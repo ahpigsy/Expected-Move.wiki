@@ -137,7 +137,7 @@ This is not so much a trading mode but rather an addition to the Stoch trading m
 ## What's the difference between Expected Move and Expected Move Plus Strategies?  
 The major difference is that Expected Move Strategy makes greater use of Limit Sell orders. It will most always try and place a Limit Sell order at the Expected High Sell Target.  It's not uncommon to see many Limit Sell orders on screen waiting to be filled. This is normal trading behaviour.  
 ![image](https://github.com/user-attachments/assets/2b34f724-67e8-4ec3-bf90-5650e9227ade)  
-Whereas Expected Move Plus uses a slightly different selling algorithm. It will initially try and place a Limit Sell order trying to maximise profit through a LIFO (last in first out) scenario. However if it sees better profit opportunities buy holding and placing a Market Sell at a higher price it will. 
+Whereas Expected Move Plus uses a slightly different selling algorithm. It will initially try and place a Limit Sell order trying to maximise profit through a LIFO (last in first out) scenario. However if it sees better profit opportunities by holding and placing a Market Sell at a higher price it will. 
 ![image](https://github.com/user-attachments/assets/44b67433-1b06-4594-b3c4-0b21dd9b51b3)  
 If you want instant gratification and a more volatile trading experience use Expected Move.  It can also help reduce holding bags of coins compared to Plus. However testing has shown that Expected Move Plus can possibly be more profitable and can certainly provide more hero trades.  
 
