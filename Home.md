@@ -146,6 +146,10 @@ If you want instant gratification and a more volatile trading experience use Exp
 1/ When changing settings it's always good practise to Stop Trading first, then make any changes and save them, then Start Trading again.  
 2/ **WARNING: Expected Move does not have any stop loss feature and it will use all funds in your account if allowed.**  
 3/ Don't change strategies between Expected Move and Expected Move Plus until you've exhausted your entire bag of quote.  Unpredictable PnL results (ie displayed trade losses) can occur if you change strategies mid stream.  
+4/ Add the Stoch Indicator and choose the choose the %K setting to view where your Stoch Buy and Sell levels are at.  
+![image](https://github.com/user-attachments/assets/f43c4c97-c81b-4613-9c72-d5380023f10a)
+![image](https://github.com/user-attachments/assets/95b9f0a6-f90b-4e24-b8c5-5de54462160d)
+
 
 ## Screenies  
 ![image](https://github.com/user-attachments/assets/858d1121-9ade-4a22-ae57-1a1c7f0b32a3)  
