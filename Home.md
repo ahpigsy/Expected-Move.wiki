@@ -149,6 +149,8 @@ If you want instant gratification and a more volatile trading experience use Exp
 4/ Add the Stoch Indicator and choose the choose the %K setting to view where your Stoch Buy and Sell levels are at.  
 ![image](https://github.com/user-attachments/assets/f43c4c97-c81b-4613-9c72-d5380023f10a)
 ![image](https://github.com/user-attachments/assets/95b9f0a6-f90b-4e24-b8c5-5de54462160d)
+![image](https://github.com/user-attachments/assets/949838fc-5291-48b3-985f-20ad5c658b17)
+
 
 
 ## Screenies  
