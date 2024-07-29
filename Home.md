@@ -161,7 +161,10 @@ Expected Move strategy showing a line of Limit orders already sold and many more
 Bitcoin doing some nice DCAing (Dollar Cost Averaging).  A wonderful example of Bitcon buying all the way day down to it's local low then selling it's entire bag to be fully in profit. Some things to note. High ROI. Longer trading period of 4 hours. Using Expected & Stoch trading mode.
 
 ![image](https://github.com/user-attachments/assets/4ba2bcbc-baf8-4395-881b-82b2198cb7ba)
-From the previous screen above. Some exceptional individual BTC trading profits.
+From the previous screen above. Some exceptional individual BTC trading profits.  
+
+![image](https://github.com/user-attachments/assets/fe49e228-c169-41ab-b3c9-da8afbeb733b)
+Example of Volitality Breakout Buying and Selling.  User sets a volatility breakout value. If the value is exceeded Expected Move will buy on the expected high price then place a Limit Sell trade at the 
 
 
 We hope you enjoyed the wiki! This will be updated on an ongoing basis.
