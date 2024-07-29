@@ -157,7 +157,11 @@ If you want instant gratification and a more volatile trading experience use Exp
 ![image](https://github.com/user-attachments/assets/858d1121-9ade-4a22-ae57-1a1c7f0b32a3)  
 Expected Move strategy showing a line of Limit orders already sold and many more in the queue to be sold at at profit. 
 
+![image](https://github.com/user-attachments/assets/2c01b520-f3dc-43e4-8dcc-0e8326e3b221)
+Bitcoin doing some nice DCAing (Dollar Cost Averaging).  A wonderful example of Bitcon buying all the way day down to it's local low then selling it's entire bag to be fully in profit. Some things to note. High ROI. Longer trading period of 4 hours. Using Expected & Stoch trading mode.
 
+![image](https://github.com/user-attachments/assets/4ba2bcbc-baf8-4395-881b-82b2198cb7ba)
+From the previous screen above. Some exceptional individual BTC trading profits.
 
 
 We hope you enjoyed the wiki! This will be updated on an ongoing basis.
