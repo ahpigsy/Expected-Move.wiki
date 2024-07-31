@@ -79,7 +79,7 @@ Use this indicator in conjunction with the user submitted 'Volatility Value' to 
 **Expected Move % Range**  
 This power-law transformation expected range is used to understand typical price movement and volatility of the pair over a significant number of periods.  
 ![image](https://github.com/user-attachments/assets/e360d9c5-9226-40dd-b59a-719f73fd30a9)  
-**It's the most critical aspect of the entire strategy. Where the strategy calculates the buy low and sell high price for a particular candle period.**
+**It's the most critical aspect of the entire strategy.  On every candle change the strategy dynamically calculates the buy low and sell high price for a particular candle period to new values.  **
  
 ## How to trade  
 
@@ -103,7 +103,7 @@ Simulator mode is your friend in this instance. Use the simulator to choose a pa
 The Expected Move % Range value gives you an indication as to the profit return you'll receive per trade when using the default trading mode Expected Move.  A higher Period will give you greater % returns but takes longer to achieve. Lower periods will give you lower returns but makes the trading more active with more frequent buys and sells. Carefully consider your Trading Limit/Period as this will impact your capital usage.
 
 ### Safety Feature 1 Trade Per Candle   
-Expected Move has a safety feature that only allows 1 trade per candle period. So consider the above trading scenarios and the consequences on your trading capital over a single days trading.  
+Expected Move has a safety feature that only allows 1 trade per candle period.  So consider the above trading scenarios and the consequences on your trading capital over a single days trading.  
 SOL/USDT Trading period 60 minutes divided into 1440 minutes per day = 24 X $40 Trading Limit = Maximum possible expenditure of $960 per day.  
 AVAX/USDT (1440/120) x 30 = $360 per day.
 JASMY/USDT (1440/15) x 12 = $1152 per day.  
