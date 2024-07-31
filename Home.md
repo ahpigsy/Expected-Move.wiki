@@ -163,8 +163,10 @@ Bitcoin doing some nice DCAing (Dollar Cost Averaging).  A wonderful example of 
 ![image](https://github.com/user-attachments/assets/4ba2bcbc-baf8-4395-881b-82b2198cb7ba)
 From the previous screen above. Some exceptional individual BTC trading profits.  
 
-![image](https://github.com/user-attachments/assets/fe49e228-c169-41ab-b3c9-da8afbeb733b)
-Example of Volitality Breakout Buying and Selling.  User sets a volatility breakout value. If the value is exceeded Expected Move will buy on the expected high price then place a Limit Sell trade at the 
+![image](https://github.com/user-attachments/assets/fe49e228-c169-41ab-b3c9-da8afbeb733b)  
+![image](https://github.com/user-attachments/assets/0d58ec77-7204-4461-b37a-70d807b5c1b3)
+
+Two examples of Volitality Breakout Buying and the corresponding selling.  User sets a volatility breakout value. If the value is exceeded Expected Move will buy on the expected high price then place a Limit Sell trade at the Stoch Profit Target level.
 
 
 We hope you enjoyed the wiki! This will be updated on an ongoing basis.
