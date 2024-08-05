@@ -149,7 +149,8 @@ There are a few things you can do.
  
 **Increase your trading period.**  
 Because Expected Move will only buy once per candle, increasing your Trading Period will slow down any buying. You can even slow buying to once a week if need be. Changing the Trading Period is not guaranteed that there will be a buy every candle period. It will depend if the candle falls to the expected low price before it will buy.  
-**Lower your Trading Limit**  Lowering your trading limit, or stop buying altogether until the market settles down.  
+**Lower your Trading Limit**  
+Lowering your trading limit, or stop buying altogether until the market settles down.  
 **Change Trading Mode to 'Expected & Stoch'**  
 Doing this will force any buys to occur only when the Lower Expected Buy Target and the Stoch Buy Level are met.  The more you lower the Stoch level the harder it will become for a buy to take place.  This option is great for catching those deep wicky dips.  
 **Trade only in Stoch Mode**  Setting Stoch to a very low value and trading in a higher time period can dramatically lower the frequency of buys and can catch some great dips at the same time.
