@@ -142,6 +142,17 @@ Whereas Expected Move Plus uses a slightly different selling algorithm. It will 
 If you want instant gratification and a more volatile trading experience use Expected Move.  It can also help reduce holding bags of coins compared to Plus. However testing has shown that Expected Move Plus can possibly be more profitable and can certainly provide more hero trades.  
 
 
+## What to do when the market goes against you?  
+In a falling market the last thing you want to do is to try and catch a falling knife. You really need to conserve your capital, so stop buying or at least reduce your buying until conditions improve.  
+There are a few things you can do.  
+![image](https://github.com/user-attachments/assets/c6220b9b-db7f-4337-ab23-052c605f1ab5)
+ 
+**Increase your trading period. **  Because Expected Move will only buy once per candle, increasing your Trading Period will slow down any buying. You can even slow buying to once a week if need be. Changing the Trading Period is not guaranteed that there will be a buy every candle period. It will depend if the candle falls to the expected low price before it will buy.  
+**Lower your Trading Limit**  Lowering your trading limit, or stop buying altogether until the market settles down.  
+**Change Trading Mode to 'Expected & Stoch'**  
+Doing this will force any buys to occur only when the Lower Expected Buy Target and the Stoch Buy Level are met.  The more you lower the Stoch level the harder it will become for a buy to take place.  This option is great for catching those deep wicky dips.  
+**Trade only in Stoch Mode**  Setting Stoch to a very low value and trading in a higher time period can dramatically lower the frequency of buys and can catch some great dips at the same time.
+
 ## Best Practises and Notes  
 1/ When changing settings it's always good practise to Stop Trading first, then make any changes and save them, then Start Trading again.  
 2/ **WARNING: Expected Move does not have any stop loss feature and it will use all funds in your account if allowed.**  
