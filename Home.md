@@ -146,7 +146,7 @@ If you want instant gratification and a more volatile trading experience use Exp
 In a falling market the last thing you want to do is to try and catch a falling knife. You really need to conserve your capital, so stop buying or at least reduce your buying until conditions improve.  
 There are a few things you can do.  
 ![image](https://github.com/user-attachments/assets/c6220b9b-db7f-4337-ab23-052c605f1ab5)  
-Turning Buy Enabled off will stop buying altogether. Increasing the Trading Period will only allow one buy per candle period. Lowering the Trading Limit will lower your spend per buy.
+_**Turning Buy Enabled off will stop buying altogether. Increasing the Trading Period will only allow one buy per candle period. Lowering the Trading Limit will lower your spend per buy.**_
  
 **Increase your trading period.**  
 Because Expected Move will only buy once per candle, increasing your Trading Period will slow down any buying. You can even slow buying to once a week if need be. Changing the Trading Period is not guaranteed that there will be a buy every candle period. It will depend if the candle falls to the expected low price before it will buy.  
