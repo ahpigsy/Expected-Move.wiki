@@ -155,6 +155,7 @@ Lowering your trading limit, or stop buying altogether until the market settles 
 **Change Trading Mode to 'Expected & Stoch'**  
 Doing this will force any buys to occur only when the Lower Expected Buy Target and the Stoch Buy Level are met.  The more you lower the Stoch level the harder it will become for a buy to take place.  This option is great for catching those deep wicky dips.  
 **Trade only in Stoch Mode**  Setting Stoch to a very low value and trading in a higher time period can dramatically lower the frequency of buys and can catch some great dips at the same time.  
+
 ![image](https://github.com/user-attachments/assets/5736917e-d01a-47ab-a335-8b19aea972c5)
 **This pair was trading on a 5 minute candle when Bitcoin had a crash. As the crash continued we moved the trading period upwards to 15, 30 and eventually 1 hour. This had the effect of widening the % range between buys and the corresponding sells too had a widening range. Because there were less buys (max 1 per candle) we kept our funds intact and when the bottom was in we turned the timeframe back to 5 minutes to take advantage of the volatility on the way back up.**   
 
