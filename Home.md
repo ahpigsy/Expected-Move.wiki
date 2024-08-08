@@ -105,10 +105,10 @@ The Expected Move % Range value gives you an indication as to the profit return 
 ### Safety Feature 1 Trade Per Candle   
 Expected Move has a safety feature that only allows 1 trade per candle period.  So consider the above trading scenarios and the consequences on your trading capital over a single days trading.  
 SOL/USDT Trading period 60 minutes divided into 1440 minutes per day = 24 X $40 Trading Limit = Maximum possible expenditure of $960 per day.  
-AVAX/USDT (1440/120) x 30 = $360 per day.
-JASMY/USDT (1440/15) x 12 = $1152 per day.  
-BTC/USDT (1440/240) x 150 = $900 per day.  
-NOT/USDT (1440/1) x 10 = $14400 per day.  
+AVAX/USDT (1440 min/120 min) x $30TL = $360 per day.
+JASMY/USDT (1440 min/15 min) x 12TL = $1152 per day.  
+BTC/USDT (1440 min/240 min ) x 150TL = $900 per day.  
+PEPE/USDT (1440 min/1 min) x 1TL = $1440 per day.  
 
 **Consider these are the maximums that could happen per day. This is unlikely as it would require the pair to be hitting the lower bound buy price on every time frame without any retracement to the upside.**
  
