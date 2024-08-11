@@ -185,5 +185,6 @@ From the previous screen above. Some exceptional individual BTC trading profits.
 
 Two examples of Volitality Breakout Buying and the corresponding selling.  User sets a volatility breakout value. If the value is exceeded Expected Move will buy on the expected high price then place a Limit Sell trade at the Stoch Profit Target level.
 
-
+![image](https://github.com/user-attachments/assets/9e38e401-447e-4a99-9eb8-ac217f638a82)  
+Expected Move is kinda smart that it knows when it wants to trade a candle period or not. In this example on the left side of the chart it's happily trading at 5 minutes. Over this last weekend the market slowed down so much so that Expected Move % Range changed to 0%. No trading. I lifted the the period to 15m and the % changed to 1.4.  Even then it didn't want to trade for some time (no trades in middle part of chart) Now this morning it started trading again, I'm now able to turn 5 minute period  back on and it's trading with a % of 0.47.
 We hope you enjoyed the wiki! This will be updated on an ongoing basis.
