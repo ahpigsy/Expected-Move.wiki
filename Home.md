@@ -132,7 +132,64 @@ Combines both Expected and Stoch modes together. In order for a Market Buy to oc
 If the Volatility Indicator is above the user inputted Volatility Value a Market Buy occurs at the Expected Move Sell Target price.  As soon as a Market buy is made the green custom price target indicator is updated with the selling price. The selling price is calculated as the Average Buy Price plus the Stoch Profit Target % value. Use this trading mode to force buys on fast moving breakouts either from a low or high position.   This is a very powerful trading mode, but can also lead to bagging coins very quickly.  
 
 **Stoch Limit Order**  
-This is not so much a trading mode but rather an addition to the Stoch trading mode. Use this option to place Limit Sell orders instead of Market Sell orders at the Stoch Profit Target price.
+This is not so much a trading mode but rather an addition to the Stoch trading mode. Use this option to place Limit Sell orders instead of Market Sell orders at the Stoch Profit Target price.  
+
+# **Introducing ExpectedMovePlus Volatility Hunter-Pair Selector**
+
+Are you ready to take your crypto trading to the next level? Meet the **ExpectedMovePlus Volatility Hunter-Pair Selector**, a powerful Gunbot autoconfig designed to enhance your trading strategy by focusing on market volatility and maximizing profit opportunities.
+
+### Key Features:
+
+- **Targeted Pair Selection**: Automatically adds trading pairs, carefully selected based on standard deviation analysis. Pairs are chosen for short-term exposure and profitability, ensuring you’re trading only the most volatile and promising assets.
+
+- **Strategic Trading Settings**: 
+  - **Profit Target**: Configured for efficient scalping, capturing small but frequent profits from short-term market movements.
+  - **Stochastic Oscillator**: Fine-tuned to optimize entry and exit points.
+  - **Volatility Breakout**: Capitalizes on market volatility, allowing for more dynamic trading opportunities.
+
+- **Smart Pair Management**:
+  - **Automated Pair Removal**: Ensures that only active pairs remain in your trading list, removing any pairs that haven’t been active or hold no balance, thus keeping your portfolio lean and focused.
+
+### Flexibility and Control:
+- **Multiple Configurations Supplied**: Several pre-configured setups are provided, each tailored for different trading scenarios. These configurations can be manually edited by the user to fit their specific needs and preferences. Every aspect of the autoconfig is fully editable in the code editor, giving you complete control over your trading strategy.
+
+### How to Use:
+- **Three Default Settings**: The ExpectedMovePlus Volatility Hunter-Pair Selector comes with three default settings:
+  - **5-minute timeframe**
+  - **15-minute timeframe**
+  - **30-minute timeframe**
+
+  Each setting is configured to trade up to 10 pairs with a trading limit of $18. These settings are reasonably aggressive, with the 5-minute timeframe being the most aggressive and the 30-minute timeframe being the least aggressive. Lowering the number of pairs will reduce your overall market exposure, allowing for a more conservative approach if desired. Or, just use it to select pairs and manage them manually.
+
+- **Getting Started**: To get started, simply rename one of the supplied configurations to `autoconfig.json` and load it into your root Gunbot folder. **Add at least one pair using the ExpectedMovePlus strategy (e.g., USDT-BTC), ensuring that it has at least some balance to prevent it from being automatically removed.**
+
+### Compatibility:
+- **Works with ExpectedMovePlus**: This autoconfig is specifically designed to work with the ExpectedMovePlus strategy, leveraging its enhanced features.
+
+### Why Choose ExpectedMovePlus Volatility Hunter-Pair Selector?
+
+This autoconfig is perfect for traders who want to harness the power of volatility and scalping strategies to maximize their trading potential. The **ExpectedMovePlus Volatility Hunter-Pair Selector** empowers you to take advantage of short-term market opportunities with confidence, allowing you to trade smarter and achieve better results.
+
+### **Warnings:**
+- **Relatively Experimental:** This autoconfig is relatively experimental. We do not recommend holding the selected pairs long term—they are designed for quick in-and-out trades.
+- **Frequent Cycling:** Gunbot will cycle through trades frequently. For optimal performance, it’s best to leave it alone to do its thing without manual intervention.
+- **Base Currency Usage:** While trading limits are set to be low, this autoconfig will use all available base currency if necessary. Ensure you have an adequate base balance and appropriate risk management strategies in place to prevent overexposure.
+- **Volatility Breakouts:** This autoconfig is set to buy during volatility breakouts, which can lead to quick market entries. This feature can be disabled by the user if desired.
+- **Pair Selection:** This autoconfig may trade pairs you probably don’t want to own, as pairs are chosen for short-term exposure and profitability. If you don't like the pair it has picked, just disable it in settings—it will be removed in the next round.
+- **Turning Off Autoconfig:** If you decide you don't want to use this autoconfig, simply use the 3-button pulldown menu and turn off autoconfig to stop it.
+- **Separate Instance:** **Do not use or combine this autoconfig with any other autoconfig file.** It is recommended that you use this autoconfig in a separate instance of Gunbot to avoid conflicts.
+- **Simulator Mode:** Works in simulator mode. **Try it there first to get a feel for how it operates before using it in live trading.**
+
+### **How to Get It:**
+- **Not Included with Standard ExpectedMove:** The ExpectedMovePlus Volatility Hunter-Pair Selector is not provided with the standard ExpectedMove download. It can only be obtained by direct contact with Ahpigsy.
+- **Paid-Up Users Only:** To access the ExpectedMovePlus Volatility Hunter-Pair Selector autoconfig, you must be a paid-up user.
+- **Contact Ahpigsy:** Once you're eligible, contact Ahpigsy on Telegram to get the autoconfig.
+- **Join Our Community:** Join our Telegram group at [https://t.me/+lyDYxBTV0atkMTc1](https://t.me/+lyDYxBTV0atkMTc1) for support, updates, and to connect with other traders.
+- **September Special Offer:** Take advantage of our 50% discount off the regular $100 price for September and get started with ExpectedMovePlus Volatility Hunter-Pair Selector for just $50!
+
+### **Availability:**
+- **Exclusive Access:** This autoconfig and the included configurations are only available to paid-up users. Make sure you’re eligible to take full advantage of this powerful trading tool.
+
 
 ## What's the difference between Expected Move and Expected Move Plus Strategies?  
 The major difference is that Expected Move Strategy makes greater use of Limit Sell orders. It will most always try and place a Limit Sell order at the Expected High Sell Target.  It's not uncommon to see many Limit Sell orders on screen waiting to be filled. This is normal trading behaviour.  
