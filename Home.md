@@ -159,9 +159,10 @@ Are you ready to take your crypto trading to the next level? Meet the **Expected
   - **15-minute timeframe**
   - **30-minute timeframe**
 
-  Each setting is configured to trade up to 10 pairs with a trading limit of $18. These settings are reasonably aggressive, with the 5-minute timeframe being the most aggressive and the 30-minute timeframe being the least aggressive. Lowering the number of pairs will reduce your overall market exposure, allowing for a more conservative approach if desired. Or, just use it to select pairs and manage them manually.
+  Each setting is configured to trade up to 10 pairs with a trading limit of $18. These settings are reasonably aggressive, with the 5-minute timeframe being the most aggressive and the 30-minute timeframe being the least aggressive. Lowering the number of pairs will reduce your overall market exposure, allowing for a more conservative approach if desired.
 
-- **Getting Started**: To get started, simply rename one of the supplied configurations to `autoconfig.json` and load it into your root Gunbot folder. **Add at least one pair using the ExpectedMovePlus strategy (e.g., USDT-BTC), ensuring that it has at least some balance to prevent it from being automatically removed.**
+- **Getting Started**: To get started, simply rename one of the supplied configurations to `autoconfig.json` and load it into your root Gunbot folder. **Add at least one pair using the ExpectedMovePlus strategy (e.g., USDT-BTC), ensuring that it has at least some balance to prevent it from being automatically removed.**  
+Turn on 'use autoconfig' from the 3 button pulldown next to the menu bar**
 
 ### Compatibility:
 - **Works with ExpectedMovePlus**: This autoconfig is specifically designed to work with the ExpectedMovePlus strategy, leveraging its enhanced features.
