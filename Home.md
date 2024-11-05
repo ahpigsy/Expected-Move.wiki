@@ -37,7 +37,7 @@ You now need to select from the Strategy pulldown either 'expected_move' or 'exp
 ![image](https://github.com/user-attachments/assets/878496e4-9362-40c1-927d-b6fda5682ba1)
 
 
-From the Basic Strategy Settings add a Trading Limit, Period and if necessary an Ignore Trades Before value. Choosing Stop On Next Full Sell will cease all trading on the pair when the entire quote has been sold.  
+From the Basic Strategy Settings add a Trading Limit, Period and if necessary an Ignore Trades Before value. Choosing "Stop On Next Full Sell" will cease all trading on the pair when the entire quote has been sold.  
 
 ![image](https://github.com/user-attachments/assets/57ee1e14-c680-4f28-b451-1715a7dd3807)  
 Next choose your Trading Modes. Default values are shown, but you must at least choose one of the following. Expected Move Mode, Stoch Mode, Stoch and Expected Combined or Volatility Breakout.  
