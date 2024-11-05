@@ -227,6 +227,10 @@ Doing this will force any buys to occur only when the Lower Expected Buy Target 
 ![image](https://github.com/user-attachments/assets/95b9f0a6-f90b-4e24-b8c5-5de54462160d)
 ![image](https://github.com/user-attachments/assets/949838fc-5291-48b3-985f-20ad5c658b17)
 
+![image](https://github.com/user-attachments/assets/d98280b6-75eb-4588-b940-0cb3d04e4040)
+
+5/ If you see the message "Expected range % is too low". It means that the internal algorithm either doesn't have enough data to calculate the expected range, or that conditions are unfavourable to trade in this candle range.  You have the option to wait until the algorithm decides it can start trading again. Or increase the trading period to the next highest timeframe. Keep doing so until the Expected Move % becomes positive. 
+
 
 
 ## Screenies  
