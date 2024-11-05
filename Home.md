@@ -187,7 +187,7 @@ This autoconfig is perfect for traders who want to harness the power of volatili
 - **Paid-Up Users Only:** To access the ExpectedMovePlus Volatility Hunter-Pair Selector autoconfig, you must be a paid-up user.
 - **Contact Ahpigsy:** Once you're eligible, contact Ahpigsy on Telegram to get the autoconfig.
 - **Join Our Community:** Join our Telegram group at [https://t.me/+lyDYxBTV0atkMTc1](https://t.me/+lyDYxBTV0atkMTc1) for support, updates, and to connect with other traders.
-- **September Special Offer:** Take advantage of our 50% discount off the regular $100 price for September and get started with ExpectedMovePlus Volatility Hunter-Pair Selector for just $50!
+- **Get Free 2 weeks usage:** New users can take advantage of our 2 weeks free usage allowing them to get started with ExpectedMove and ExpectedMovePlus. Contact Ahpigsy directly through the Telegram group to get this special access.
 
 ### **Availability:**
 - **Exclusive Access:** This autoconfig and the included configurations are only available to paid-up users. Make sure you’re eligible to take full advantage of this powerful trading tool.
