@@ -34,9 +34,10 @@ Welcome to the Expected Move strategy tutorial!
 After adding a new pair from the Trading Settings Page, edit the pair.
 You now need to select from the Strategy pulldown either 'expected_move' or 'expected_move_plus'  
 
-![image](https://github.com/user-attachments/assets/97d371df-1f0b-41c9-b1fb-267f1fa3281d)  
+![image](https://github.com/user-attachments/assets/878496e4-9362-40c1-927d-b6fda5682ba1)
 
-From the Basic Strategy Settings add a Trading Limit, Period and if necessary an Ignore Trades Before value  
+
+From the Basic Strategy Settings add a Trading Limit, Period and if necessary an Ignore Trades Before value. Choosing Stop On Next Full Sell will cease all trading on the pair when the entire quote has been sold.  
 
 ![image](https://github.com/user-attachments/assets/57ee1e14-c680-4f28-b451-1715a7dd3807)  
 Next choose your Trading Modes. Default values are shown, but you must at least choose one of the following. Expected Move Mode, Stoch Mode, Stoch and Expected Combined or Volatility Breakout.  
@@ -79,8 +80,8 @@ Use this indicator in conjunction with the user submitted 'Volatility Value' to 
 **Expected Move % Range**  
 This power-law transformation expected range is used to understand typical price movement and volatility of the pair over a significant number of periods.  
 ![image](https://github.com/user-attachments/assets/e360d9c5-9226-40dd-b59a-719f73fd30a9)  
-**It's the most critical aspect of the entire strategy.  On every candle change the strategy dynamically calculates the buy low and sell high price for a particular candle period to new values.  **
- 
+**It's the most critical aspect of the entire strategy.  On every candle change the strategy dynamically calculates the buy low and sell high price for a particular candle period to new values.**
+
 ## How to trade  
 
 ### Pair/Period/Trading Limit  
